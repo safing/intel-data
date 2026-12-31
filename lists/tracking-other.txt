@@ -1,3 +1,5 @@
 # Copyright by Intel-Data Authors
 # Managed by Safing at https://github.com/safing/intel-data
 # License: CC-BY-SA-4.0
+
+hexagon-cdn.com # Sift device fingerprinting, reached through customer CNAMEs (e.g. s-cdn.anthropic.com)
